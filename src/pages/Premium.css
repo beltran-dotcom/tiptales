@@ -1,0 +1,166 @@
+.premium-page {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.premium-header h1 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+    background: linear-gradient(to right, var(--color-primary), var(--color-secondary));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.premium-header p {
+    color: var(--color-text-dim);
+    font-size: 1.2rem;
+    margin-bottom: 60px;
+}
+
+.plans-grid {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.plan-card {
+    background: var(--color-bg-card);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 20px;
+    padding: 40px;
+    width: 350px;
+    position: relative;
+    transition: transform 0.3s;
+}
+
+.plan-card:hover {
+    transform: translateY(-10px);
+    border-color: var(--color-primary);
+}
+
+.plan-card.recommended {
+    border: 2px solid var(--color-primary);
+    box-shadow: 0 0 30px rgba(99, 102, 241, 0.2);
+}
+
+.plan-card .badge {
+    position: absolute;
+    top: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: var(--color-primary);
+    padding: 5px 20px;
+    border-radius: 20px;
+    font-size: 0.8em;
+    font-weight: bold;
+}
+
+.plan-card.is-expanded {
+    width: 400px;
+}
+
+.plan-card h2 {
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+}
+
+.price {
+    font-size: 3rem;
+    font-weight: 800;
+    margin-bottom: 30px;
+    color: var(--color-text-light);
+}
+
+.price span {
+    font-size: 1rem;
+    color: var(--color-text-dim);
+    font-weight: 400;
+}
+
+.features-list {
+    list-style: none;
+    text-align: left;
+    margin-bottom: 20px;
+    padding: 0;
+}
+
+.feature-item {
+    margin-bottom: 12px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.feature-item:last-child {
+    border-bottom: none;
+}
+
+.feature-label {
+    display: block;
+    color: var(--color-text-light);
+    font-weight: 600;
+    font-size: 1rem;
+}
+
+.feature-detail {
+    margin-top: 10px;
+    font-size: 0.9rem;
+    color: #a1a1aa;
+    line-height: 1.6;
+    background: rgba(255, 255, 255, 0.03);
+    padding: 10px;
+    border-radius: 8px;
+    border-left: 2px solid var(--color-primary);
+}
+
+.details-toggle-btn {
+    background: transparent;
+    border: none;
+    color: var(--color-primary);
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+    margin-bottom: 25px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-left: auto;
+    margin-right: auto;
+    transition: opacity 0.2s;
+}
+
+.details-toggle-btn:hover {
+    opacity: 0.8;
+}
+
+.details-toggle-btn .arrow {
+    font-size: 0.8rem;
+    transition: transform 0.3s;
+}
+
+.details-toggle-btn .arrow.up {
+    transform: rotate(180deg);
+}
+
+.subscribe-btn {
+    width: 100%;
+    padding: 15px;
+    background: var(--color-bg-dark);
+    border: 1px solid var(--color-primary);
+    color: var(--color-primary);
+    border-radius: 10px;
+    font-weight: 700;
+    font-size: 1.1rem;
+    transition: all 0.2s;
+}
+
+.plan-card.recommended .subscribe-btn {
+    background: linear-gradient(90deg, var(--color-primary), var(--color-secondary));
+    color: white;
+    border: none;
+}
+
+.subscribe-btn:hover {
+    transform: scale(1.02);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
